@@ -1,0 +1,53 @@
+{
+    "layout": {
+        "hspace": "1.6mm",
+        "vspace": "1.6mm",
+        "renamenet": "{orig}"
+    },
+    "tabs": {
+        "type": "annotation",
+        "tabfootprints": "Custom_Footprints:Tab",
+        "fillet": "0.65mm"
+    },
+    "cuts": {
+        "type": "vcuts",
+        "clearance": "1mm",
+        "endprolongation": "0mm",
+        "textprolongation": "0mm",
+        "textoffset": "-10mm",
+        "layer": "User.5"
+    },
+    "framing": {
+        "type": "tightframe",
+        "hspace": "1.6mm",
+        "vspace": "1.6mm",
+        "slotwidth": "1.6mm",
+        "fillet": "5mm"
+    },
+    "tooling": {
+        "type": "4hole",
+        "hoffset": "17.6mm",
+        "voffset": "3.85mm",
+        "soldermaskmargin": "0.1mm"
+    },
+    "fiducials": {
+        "type": "4fid",
+        "hoffset": "3.85mm",
+        "voffset": "3.85mm",
+        "opening": "2mm"
+    },
+    "text": {
+        "type": "simple",
+        "voffset": "2.5mm",
+        "text": "WAYWAYWAY"
+    },
+    "page": {
+        "anchor": "tl",
+        "posx": "0mm",
+        "posy": "0mm"
+    },
+    "post": {
+        "copperfill": "True",
+        "millradius": "0.8mm"
+    }
+}

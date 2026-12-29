@@ -1,0 +1,6 @@
+(version 1)
+(rule clearance1
+	(layer "F.Cu")
+    (condition "A.Type == 'Zone' && B.Type == 'Pad' && B.Pad_Type == 'SMD' && B.NetClass != '50Ohm'")
+    (constraint clearance (min 0.25mm))
+)
